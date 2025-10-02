@@ -6,3 +6,5 @@
 <h3>Nesse segundo desafio, usei HTML e iniciei a personalização com o CSS</h3>
 <br>
 <h4>Vem muito mais por ai!</h4>
+
+<img src="https://github.com/jmcardosoo/Desafio-CSS-Iniciante/blob/main/img/print%20css%20iniciante.png?raw=true">
